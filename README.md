@@ -11,8 +11,5 @@ El diseño permite alternar entre las vistas de login y registro con un solo bot
 ## ✨ Características
 - Diseño limpio y responsivo.  
 - Animaciones suaves al cambiar entre login y registro.  
-- Interfaz intuitiva y moderna.  
-
-## 📷 Vista previa
-*(Agrega aquí una captura o gif del proyecto si lo deseas)*
+- Interfaz intuitiva y moderna.
 
